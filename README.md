@@ -1,10 +1,13 @@
 # bb-extra
 
-Plugins for bb. [Inline Code Copy](plugins/inline-code-copy) adds a copy button to inline code in chat messages.
+Plugins for bb.
+
+- [Inline Code Copy](plugins/inline-code-copy) adds a copy button to inline code in chat messages.
+- [Compact Composer](plugins/compact-composer) makes the prompt box one line tall and grows it up to 10 lines.
 
 ## Install from a local checkout
 
-Run from the repository root.
+Run from the repository root. Replace `inline-code-copy` with the plugin you want.
 
 ```sh
 npm --prefix plugins/inline-code-copy ci

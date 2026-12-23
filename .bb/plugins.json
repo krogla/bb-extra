@@ -6,6 +6,10 @@
     {
       "name": "inline-code-copy",
       "source": "./plugins/inline-code-copy"
+    },
+    {
+      "name": "compact-composer",
+      "source": "./plugins/compact-composer"
     }
   ]
 }
