@@ -1,0 +1,24 @@
+{
+  "name": "bb-plugin-inline-code-copy",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": ["bb-plugin"],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Inline Code Copy",
+    "description": "Copy inline code in chat messages with one click.",
+    "branding": {
+      "icon": "Copy"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
