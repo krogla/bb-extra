@@ -3,7 +3,7 @@
 Plugins for bb.
 
 - [Inline Code Copy](plugins/inline-code-copy) adds a copy button to inline code in chat messages.
-- [Compact Composer](plugins/compact-composer) makes the prompt box one line tall and grows it up to 10 lines.
+- [Compact Composer](plugins/compact-composer) makes the prompt box one line tall and grows it up to 10 lines. It also asks before Stop cancels a run.
 
 ## Install from a local checkout
 

@@ -11,7 +11,7 @@
   },
   "bb": {
     "name": "Compact Composer",
-    "description": "Prompt box starts one line tall, grows up to 10 lines, then scrolls.",
+    "description": "Prompt box starts one line tall, grows up to 10 lines, then scrolls. Stop asks for confirmation.",
     "branding": {
       "icon": "TextCursorInput"
     },
